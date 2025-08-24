@@ -1,0 +1,81 @@
+[{
+        "title": "What does HTML stand for?",
+        "answer_1": "Hyper Tool Markup Language",
+        "answer_2": "High Text Markup Language",
+        "answer_3": "Hyper Text Markup Language",
+        "answer_4": "Hyperlink Text Markup Language",
+        "right_answer": "Hyper Text Markup Language"
+    },
+    {
+        "title": "Which programming language is primarily used for web development on the server side?",
+        "answer_1": "JavaScript",
+        "answer_2": "Python",
+        "answer_3": "HTML",
+        "answer_4": "CSS",
+        "right_answer": "Python"
+    },
+    {
+        "title": "What is the primary function of a DNS?",
+        "answer_1": "Data Storage",
+        "answer_2": "Domain Name Resolution",
+        "answer_3": "File Transfer",
+        "answer_4": "Email Routing",
+        "right_answer": "Domain Name Resolution"
+    },
+    {
+        "title": "Which database management system is known for its relational model?",
+        "answer_1": "MongoDB",
+        "answer_2": "MySQL",
+        "answer_3": "Redis",
+        "answer_4": "Cassandra",
+        "right_answer": "MySQL"
+    },
+    {
+        "title": "What is the name of the version control system created by Linus Torvalds?",
+        "answer_1": "SVN",
+        "answer_2": "Mercurial",
+        "answer_3": "Git",
+        "answer_4": "Bazaar",
+        "right_answer": "Git"
+    },
+    {
+        "title": "Which protocol is used to secure data transmission over the internet?",
+        "answer_1": "FTP",
+        "answer_2": "HTTP",
+        "answer_3": "HTTPS",
+        "answer_4": "SMTP",
+        "right_answer": "HTTPS"
+    },
+    {
+        "title": "What framework is commonly used for building user interfaces in JavaScript?",
+        "answer_1": "Flask",
+        "answer_2": "Vue.js",
+        "answer_3": "Spring",
+        "answer_4": "Rails",
+        "right_answer": "Vue.js"
+    },
+    {
+        "title": "What does API stand for?",
+        "answer_1": "Application Programming Interface",
+        "answer_2": "Automated Process Integration",
+        "answer_3": "Advanced Programming Interface",
+        "answer_4": "Application Process Integration",
+        "right_answer": "Application Programming Interface"
+    },
+    {
+        "title": "Which operating system is known for being open-source and Unix-like?",
+        "answer_1": "Windows",
+        "answer_2": "macOS",
+        "answer_3": "Linux",
+        "answer_4": "Solaris",
+        "right_answer": "Linux"
+    },
+    {
+        "title": "What is the term for optimizing a website to rank higher in search engine results?",
+        "answer_1": "SEM",
+        "answer_2": "SEO",
+        "answer_3": "SMM",
+        "answer_4": "PPC",
+        "right_answer": "SEO"
+    }
+]
